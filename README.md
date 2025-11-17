@@ -1,54 +1,61 @@
-## Hi there 👋
+[English]
+# Hello! Welcome to my GitHub
 
-My name is **Jefferson B. A. Silva**, currently I'm a **PhD candidate** in **Mathematics** at the Federal University of Minas Gerais (Brazil) and a **Data/Bussines Inteligece Analysis** enthusiast.
+I’m **Jefferson Barbosa Amorim Silva** — a mathematician by training (Bachelor’s, Master’s, and half a PhD so far), passionate about **data, data engineering, business intelligence**, and everything related to turning information into something truly useful.
 
-<!-- Actual text -->
+Here you’ll find a bit of my world: projects I write to study, small everyday automations, data analysis tools, dashboards, and other technical adventures I’ve decided to document along the way.
 
-## You can find me on 
+I like to keep things simple, direct, and well-organized.
+And yes: I use **Python, SQL, Markdown, and LaTeX** — because life is already complicated enough without messy tools 😄
 
+## What I do and what I've been working on
+- **Data engineering & analytics** – pipeline development, project structuring, and quality best practices.
+- **Python** – from ETL processes to small utilities that automate workflows.
+- **Business Intelligence** – Power BI, data modeling, metrics, and data storytelling.
+- **Personal projects** – a DataSUS datalakehouse, hospital indicator monitoring, Python helper functions, and more.
+- **Mathematics** – academic research, modeling, and a healthy amount of abstraction that actually helps a lot in the data world.
+
+## Where to find me
 <div> 
-  <a href = "mailto:jeffauh@gmail.com">
-     <img src="https://img.shields.io/badge/-Email-ff3366?style=for-the-badge&logo=gmail&logoColor=white" target="_blank">
-  </a>
-  <a href = ="https://www.linkedin.com/in/jefferson-silva-78621197/" target="_blank">
-    <img src="https://img.shields.io/badge/-Linkedin-ff3366?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
-</a>  
+	<a href="mailto:jeffauh@gmail.com" target="_blank"> <img src="https://img.shields.io/badge/-Email-ff3366?style=for-the-badge&logo=gmail&logoColor=white"> </a> 
+	<a href="https://www.linkedin.com/in/jefferson-silva-78621197/" target="_blank"> <img src="https://img.shields.io/badge/-Linkedin-ff3366?style=for-the-badge&logo=linkedin&logoColor=white"> </a> 
 </div>
 
-## Tecnnology
+## About me
 
-<!-- ![](https://img.shields.io/badge/<WORD_ON_LEFT>-<WORD_ON_RIGHT>-informational?style=flat&logo=<LOGO_NAME>&logoColor=white&color=ff3366) -->
+I enjoy sports, triathlon, project organization, learning new technologies, and turning ideas into working solutions.
+If you're into these things too, you'll probably enjoy what you find here.
 
-![](https://img.shields.io/badge/Code-Python-informational?style=square&logo=Python&logoColor=white&color=ff3366)
-![](https://img.shields.io/badge/Library-Pandas-informational?style=flat&logo=Pandas&logoColor=white&color=ff3366)
+Thanks for stopping by!
 
-![](https://img.shields.io/badge/Tool-Microsoft_Power_BI-informational?style=flat&logo=PowerBI&logoColor=white&color=ff3366)
-![](https://img.shields.io/badge/Tool-Office_Suite-informational?style=flat&logo=microsoft&logoColor=white&color=ff3366)
+---
+[Portuguese]
+# Olá! Bem-vindo ao meu GitHub
 
+Sou **Jefferson Barbosa Amorim Silva** — matemático de formação (Licenciatura, Mestrado e meio-Doutorado ), apaixonado por **dados, engenharia de dados, business intelligence** e tudo que envolve transformar informação em algo útil de verdade.
 
-![](https://img.shields.io/badge/Typing-LaTeX-informational?style=flat&logo=latex&logoColor=white&color=ff3366)
-![](https://img.shields.io/badge/Typing-MarkDown-informational?style=flat&logo=markdown&logoColor=white&color=ff3366)
+Aqui você vai encontrar um pouco do meu mundo: projetos que escrevo para estudar, pequenas automações do dia a dia, ferramentas para análise de dados, dashboards e outras aventuras técnicas que resolvi registrar.
 
+Gosto de manter as coisas simples, diretas e organizadas.
+E sim: uso **Python, SQL, Markdown e LaTeX** porque a vida já é complicada demais para ferramentas bagunçadas 😄
 
+## O que eu faço e no que tenho trabalhado
 
+- **Engenharia e análise de dados** – construção de pipelines, organização de projetos e boas práticas de qualidade.
+- **Python** – desde ETL até pequenos utilitários para automatizar workflows.
+- **Business Intelligence** – Power BI, modelagem, métricas e storytelling com dados.
+- **Projetos pessoais** – datalakehouse com DataSUS, monitoramento de indicadores hospitalares, organização de funções auxiliares em Python, entre outros.
+- **Matemática** – pesquisa acadêmica, modelagem e uma boa dose de abstração que acaba ajudando bastante no mundo dos dados.
 
+## Onde me encontrar
+<div> 
+	<a href="mailto:jeffauh@gmail.com" target="_blank"> <img src="https://img.shields.io/badge/-Email-ff3366?style=for-the-badge&logo=gmail&logoColor=white"> </a> 
+	<a href="https://www.linkedin.com/in/jefferson-silva-78621197/" target="_blank"> <img src="https://img.shields.io/badge/-Linkedin-ff3366?style=for-the-badge&logo=linkedin&logoColor=white"> </a> 
+</div>
 
+## Sobre mim
 
-<!-- For quite some time, I've been using LaTeX for all my typing needs.  Even though recently I became a Markdown fan, I need to mention that LaTeX is a language that I know a bit.
+Gosto de esportes, triathlon, organização de projetos, aprender novas tecnologias e transformar ideias em algo que funcione.
+Se você curte essas coisas também, provavelmente vai gostar do que encontrar por aqui.
 
-More recently, I started learning Python as a tool for my Data/BI analysis. My main focus using Python is to get used to and improve the workflow of doing preliminary research and preparing databases to import into other software, such as Microsoft Power BI and Google Studio. 
-
-<!--
-**jeffinish/jeffinish** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Obrigado por visitar!
