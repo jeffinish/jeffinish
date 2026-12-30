@@ -1,61 +1,51 @@
-[English]
-# Hello! Welcome to my GitHub
+[English](#english) · [Português](#português)
 
-I’m **Jefferson Barbosa Amorim Silva** — a mathematician by training (Bachelor’s, Master’s, and half a PhD so far), passionate about **data, data engineering, business intelligence**, and everything related to turning information into something truly useful.
+# English
 
-Here you’ll find a bit of my world: projects I write to study, small everyday automations, data analysis tools, dashboards, and other technical adventures I’ve decided to document along the way.
+## Hi, I'm Jefferson Silva
 
-I like to keep things simple, direct, and well-organized.
-And yes: I use **Python, SQL, Markdown, and LaTeX** — because life is already complicated enough without messy tools 😄
+I'm a data engineer and analyst. I work with **private health insurance** (*saúde suplementar*, in Brazil) and with **banking, payments and cards**: large volumes of data, complex business rules and reconciliation.
 
-## What I do and what I've been working on
-- **Data engineering & analytics** – pipeline development, project structuring, and quality best practices.
-- **Python** – from ETL processes to small utilities that automate workflows.
-- **Business Intelligence** – Power BI, data modeling, metrics, and data storytelling.
-- **Personal projects** – a DataSUS datalakehouse, hospital indicator monitoring, Python helper functions, and more.
-- **Mathematics** – academic research, modeling, and a healthy amount of abstraction that actually helps a lot in the data world.
+I'm a mathematician by training, with a Bachelor's, a Master's and half a PhD so far.
 
-## Where to find me
-<div> 
-	<a href="mailto:jeffauh@gmail.com" target="_blank"> <img src="https://img.shields.io/badge/-Email-ff3366?style=for-the-badge&logo=gmail&logoColor=white"> </a> 
-	<a href="https://www.linkedin.com/in/jefferson-silva-78621197/" target="_blank"> <img src="https://img.shields.io/badge/-Linkedin-ff3366?style=for-the-badge&logo=linkedin&logoColor=white"> </a> 
-</div>
+### What I work with
 
-## About me
+- **Health insurance:** medical claims auditing, hospital efficiency, care management, utilization and loss ratio, and regulatory filings. My experience includes Unimed-BH.
+- **Banking, payments and cards:** high-volume card data processing, complex business rules, reconciliation and Open Finance. My experience includes Banco Inter.
+- **Data science:** risk classification, prediction models and text extraction from medical exams.
 
-I enjoy sports, triathlon, project organization, learning new technologies, and turning ideas into working solutions.
-If you're into these things too, you'll probably enjoy what you find here.
+**Tools:** Python, SQL, AWS, Azure, PostgreSQL, Power BI, Tableau and Metabase.
 
-Thanks for stopping by!
+### Outside work
+
+I enjoy triathlon, keeping projects organized and writing in LaTeX.
+
+<a href="https://d31jocqdxa4h65.cloudfront.net/"><img src="https://img.shields.io/badge/-Website-ff3366?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+<a href="mailto:jeffauh@gmail.com"><img src="https://img.shields.io/badge/-Email-ff3366?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://www.linkedin.com/in/jefferson-silva-78621197/"><img src="https://img.shields.io/badge/-LinkedIn-ff3366?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 
 ---
-[Portuguese]
-# Olá! Bem-vindo ao meu GitHub
 
-Sou **Jefferson Barbosa Amorim Silva** — matemático de formação (Licenciatura, Mestrado e meio-Doutorado ), apaixonado por **dados, engenharia de dados, business intelligence** e tudo que envolve transformar informação em algo útil de verdade.
+# Português
 
-Aqui você vai encontrar um pouco do meu mundo: projetos que escrevo para estudar, pequenas automações do dia a dia, ferramentas para análise de dados, dashboards e outras aventuras técnicas que resolvi registrar.
+## Olá, eu sou o Jefferson Silva
 
-Gosto de manter as coisas simples, diretas e organizadas.
-E sim: uso **Python, SQL, Markdown e LaTeX** porque a vida já é complicada demais para ferramentas bagunçadas 😄
+Sou engenheiro e analista de dados. Trabalho com **saúde suplementar** e com **banking, meios de pagamento e cartões**: grandes volumes de dados, regras de negócio complexas e conciliação.
 
-## O que eu faço e no que tenho trabalhado
+Sou matemático de formação, com licenciatura, mestrado e meio doutorado até aqui.
 
-- **Engenharia e análise de dados** – construção de pipelines, organização de projetos e boas práticas de qualidade.
-- **Python** – desde ETL até pequenos utilitários para automatizar workflows.
-- **Business Intelligence** – Power BI, modelagem, métricas e storytelling com dados.
-- **Projetos pessoais** – datalakehouse com DataSUS, monitoramento de indicadores hospitalares, organização de funções auxiliares em Python, entre outros.
-- **Matemática** – pesquisa acadêmica, modelagem e uma boa dose de abstração que acaba ajudando bastante no mundo dos dados.
+### Com o que eu trabalho
 
-## Onde me encontrar
-<div> 
-	<a href="mailto:jeffauh@gmail.com" target="_blank"> <img src="https://img.shields.io/badge/-Email-ff3366?style=for-the-badge&logo=gmail&logoColor=white"> </a> 
-	<a href="https://www.linkedin.com/in/jefferson-silva-78621197/" target="_blank"> <img src="https://img.shields.io/badge/-Linkedin-ff3366?style=for-the-badge&logo=linkedin&logoColor=white"> </a> 
-</div>
+- **Saúde suplementar:** auditoria de contas, eficiência hospitalar, gestão assistencial, utilização e sinistralidade, e envios regulatórios. Minha experiência inclui a Unimed-BH.
+- **Banking, meios de pagamento e cartões:** processamento de grandes volumes de dados de cartão, regras de negócio complexas, conciliação e Open Finance. Minha experiência inclui o Banco Inter.
+- **Ciência de dados:** classificação de risco, modelos de predição e extração de texto em exames.
 
-## Sobre mim
+**Ferramentas:** Python, SQL, AWS, Azure, PostgreSQL, Power BI, Tableau e Metabase.
 
-Gosto de esportes, triathlon, organização de projetos, aprender novas tecnologias e transformar ideias em algo que funcione.
-Se você curte essas coisas também, provavelmente vai gostar do que encontrar por aqui.
+### Fora do trabalho
 
-Obrigado por visitar!
+Gosto de triathlon, de manter projetos organizados e de escrever em LaTeX.
+
+<a href="https://d31jocqdxa4h65.cloudfront.net/"><img src="https://img.shields.io/badge/-Site-ff3366?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site"></a>
+<a href="mailto:jeffauh@gmail.com"><img src="https://img.shields.io/badge/-Email-ff3366?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://www.linkedin.com/in/jefferson-silva-78621197/"><img src="https://img.shields.io/badge/-LinkedIn-ff3366?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
